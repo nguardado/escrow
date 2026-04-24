@@ -1,0 +1,23 @@
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Next.js
+.next/
+out/
+
+# Foundry
+cache/
+out/
+broadcast/
+cache_forge/
+
+# Environment
+.env
+.env.local
+
+# IDEs and OS
+.vscode/
+.idea/
+.DS_Store
